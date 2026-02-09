@@ -56,3 +56,4 @@ Si ça aide d'autres personnes en cours de route, tant mieux !
 
 ## Intégrations
 * [MCP dans VSCode](https://code.visualstudio.com/docs/copilot/customization/mcp-servers)
+* [How to add MCP Servers to Claude Desktop with Docker MCP Toolkit](https://www.docker.com/blog/connect-mcp-servers-to-claude-desktop-with-mcp-toolkit/)
