@@ -28,9 +28,13 @@ Claude (Host)
 * MCP Gateway : Docker Toolkit comme couche de routage sécurisée
 * MCP Servers : Contextualisés dans containers Docker locaux
 
+* Local :
+* Background : 
+* Cloud :
+
 ## Risques identifiés
 ### ⚠️ Compromis sécurité vs autonomie
-La puissance des agents IA nécessite des accès étendus, créant des risques d'infiltration de données. Cette infrastructure vise à encadrer ces risques tout en permettant l'exploration des capacités.
+La puissance des agents IA nécessite des accès étendus, créant des risques d'infiltration de données.
 
 ### ⚠️ Machines locales = mini-serveurs critiques
 Le retour du traitement de données en local transforme chaque poste de travail en serveur contextualisé au prompteur, augmentant considérablement la valeur et la fragilité des endpoints individuels.
