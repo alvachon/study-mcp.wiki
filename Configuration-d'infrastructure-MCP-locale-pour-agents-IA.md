@@ -70,3 +70,8 @@ Si ça aide d'autres personnes en cours de route, tant mieux !
 * Let the master agent learn from the experience how to be cost effective and efficient.
 * The master agent ask feedback and notes from workers agent, and handles the database
 * Pass CLI tools before MCP (Note : How to secure them in that context ?)
+* Install code intelligence plugins for typed languages
+* Create Custom [hooks](https://code.claude.com/docs/en/hooks)
+* Create [Skill](https://code.claude.com/docs/en/skills) (give Claude domain knowledge)
+* Keep CLAUDE.md under ~500 lines by including only essentials.
+* [Work efficiently on complex tasks](https://code.claude.com/docs/en/costs#work-efficiently-on-complex-tasks)
